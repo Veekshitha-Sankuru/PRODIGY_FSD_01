@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Smooth modern gradient */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card */
+.container {
+    width: 320px;
+    padding: 35px;
+    border-radius: 16px;
+
+    /* Glass effect */
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Heading */
+h2 {
+    margin-bottom: 25px;
+    color: white;
+    font-weight: 600;
+}
+
+/* Input Group */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+
+    border-radius: 8px;
+    border: none;
+    outline: none;
+
+    font-size: 14px;
+
+    background: rgba(255, 255, 255, 0.9);
+    transition: 0.3s;
+}
+
+/* Focus Effect */
+input:focus {
+    box-shadow: 0 0 0 2px #667eea;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+
+    background: #ffffff;
+    color: #667eea;
+
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #f0f0f0;
+    transform: translateY(-2px);
+}
+
+/* Message */
+p {
+    margin-top: 12px;
+    color: white;
+    font-size: 14px;
+}
+
+/* Link */
+a {
+    display: block;
+    margin-top: 18px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.success {
+    color: #90ee90;
+}
